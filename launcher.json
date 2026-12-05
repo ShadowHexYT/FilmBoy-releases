@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "filmboy",
+  "name": "Film Boy",
+  "type": "app",
+  "description": "The crew's movie and show watch list: ratings, trailers, Pick tonight. Syncs live with the website and phones.",
+  "author": "Hunter",
+  "asset": "_x64-setup.exe",
+  "installArgs": [
+    "/S"
+  ],
+  "detectName": "Film Boy",
+  "category": "Movies & TV"
+}
