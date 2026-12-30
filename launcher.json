@@ -3,12 +3,13 @@
   "id": "filmboy",
   "name": "Film Boy",
   "type": "app",
-  "description": "The crew's movie and show watch list: ratings, trailers, Pick tonight. Syncs live with the website and phones.",
+  "description": "Track movies, shows, and games with friends. Pick up where you left off, compare ratings, and choose what to watch or play together.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
     "/S"
   ],
   "detectName": "Film Boy",
-  "category": "Movies & TV"
+  "category": "Movies & TV",
+  "icon": "icon.png"
 }
